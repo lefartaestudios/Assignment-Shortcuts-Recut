@@ -1,0 +1,14 @@
+{
+  "name": "assignment-shortcuts",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Educational app shortcuts directory",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
